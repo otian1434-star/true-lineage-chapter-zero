@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+*.log
+
+# Local planning, source artwork and research records
+營運企劃/
+中文LOGO/
+英文LOGO/
+社群宣傳素材/
+data/references/
+data/image-generation.json
+.env
+.env.*

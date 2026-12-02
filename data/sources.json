@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-12-01T14:20:53.928Z",
+  "sources": [
+    {
+      "name": "NCSOFT 天堂：經典版遊戲百科",
+      "url": "https://lineageclassic.plaync.com/zh-tw/info/monster",
+      "api": "https://api-goats.plaync.com/linclassic/v2.0",
+      "scope": "官方當前公開繁體中文百科列表與基礎強化等級詳情；非真天堂伺服器設定。"
+    },
+    {
+      "name": "6Sword 經典版補充查閱",
+      "url": "https://6sword.com/zh-TW/lc",
+      "scope": "僅提供外部查閱，未複製其資料庫。"
+    },
+    {
+      "name": "HIVEARY 掉寶補充查閱",
+      "url": "https://www.hiveary.org/system-dev/lineage-drop-query",
+      "scope": "僅提供外部查閱，未複製其資料庫。"
+    }
+  ],
+  "counts": {
+    "monster": 422,
+    "item": 535,
+    "spell": 103,
+    "craft": 60
+  },
+  "errors": []
+}

@@ -1,0 +1,17 @@
+{
+  "verifiedAt": "2026-12-02T12:34:46.021Z",
+  "entriesOpened": 1120,
+  "localImagesChecked": 878,
+  "checks": [
+    "all encyclopedia detail dialogs",
+    "pagination",
+    "recipe quantities and success rate",
+    "monster-item cross reference",
+    "thief spell search",
+    "search escaping",
+    "navigation",
+    "sponsor pending state",
+    "footer links"
+  ],
+  "errors": []
+}

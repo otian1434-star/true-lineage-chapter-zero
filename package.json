@@ -1,0 +1,1 @@
+{"name":"true-lineage-chapter-zero","version":"1.0.0","private":true,"description":"真天堂 第零章官方網站","scripts":{"dev":"node tools/serve.mjs","start":"node tools/serve.mjs","check":"node --check app.js && node --check config.js"},"devDependencies":{"jsdom":"^29.1.1"}}
