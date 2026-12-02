@@ -20,9 +20,10 @@
   ],
   "counts": {
     "monster": 422,
-    "item": 535,
-    "spell": 103,
+    "item": 536,
+    "spell": 120,
     "craft": 60
   },
-  "errors": []
+  "errors": [],
+  "spellsUpdatedAt": "2026-12-02T12:43:50.145Z"
 }

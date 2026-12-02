@@ -14,5 +14,5 @@ await Promise.all(Array.from({length:4},worker));
 d.counts.item=d.item.length;
 await writeFile(file,JSON.stringify(d));
 await writeFile(new URL('../data/encyclopedia.js',import.meta.url),'window.ENCYCLOPEDIA = '+JSON.stringify(d)+';\n');
-await writeFile(new URL('../data/sources.json',import.meta.url),JSON.stringify({generatedAt:d.generatedAt,sources:d.sources,counts:d.counts,errors:d.errors},null,2));
+await writeFile(new URL('../data/sources.json',import.meta.url),JSON.stringify({generatedAt:d.generatedAt,spellsUpdatedAt:d.spellsUpdatedAt,sources:d.sources,counts:d.counts,errors:d.errors},null,2));
 console.log(JSON.stringify({counts:d.counts,errors:d.errors}));
