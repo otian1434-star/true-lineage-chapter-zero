@@ -5,7 +5,7 @@
       "name": "NCSOFT 天堂：經典版遊戲百科",
       "url": "https://lineageclassic.plaync.com/zh-tw/info/monster",
       "api": "https://api-goats.plaync.com/linclassic/v2.0",
-      "scope": "官方當前公開繁體中文百科列表與基礎強化等級詳情；非真天堂伺服器設定。"
+      "scope": "公開繁體中文百科列表與基礎強化等級詳情；目前已收錄資料經使用者確認作為真天堂本服設定，重新擷取後須核對是否同步採用。"
     },
     {
       "name": "6Sword 經典版補充查閱",

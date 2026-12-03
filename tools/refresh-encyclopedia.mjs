@@ -21,7 +21,7 @@ async function search(kind,params={}){
   return rows;
 }
 const categories={item:await get('/game/item/category'),monster:await get('/game/monster/form'),regions:await get('/game/monster/region'),classes:await get('/game/character/class')};
-const data={generatedAt:new Date().toISOString(),referenceOnly:true,sources:[{name:'NCSOFT 天堂：經典版遊戲百科',url:publicSite+'monster',api,scope:'官方當前公開繁體中文百科列表與基礎強化等級詳情；非真天堂伺服器設定。'},{name:'6Sword 經典版補充查閱',url:'https://6sword.com/zh-TW/lc',scope:'僅提供外部查閱，未複製其資料庫。'},{name:'HIVEARY 掉寶補充查閱',url:'https://www.hiveary.org/system-dev/lineage-drop-query',scope:'僅提供外部查閱，未複製其資料庫。'}],categories,counts:{},errors:[]};
+const data={generatedAt:new Date().toISOString(),referenceOnly:true,sources:[{name:'NCSOFT 天堂：經典版遊戲百科',url:publicSite+'monster',api,scope:'重新擷取的公開繁體中文百科資料僅供核對；須確認真天堂同步採用後，才可作為本服設定公開。'},{name:'6Sword 經典版補充查閱',url:'https://6sword.com/zh-TW/lc',scope:'僅提供外部查閱，未複製其資料庫。'},{name:'HIVEARY 掉寶補充查閱',url:'https://www.hiveary.org/system-dev/lineage-drop-query',scope:'僅提供外部查閱，未複製其資料庫。'}],categories,counts:{},errors:[]};
 for(const kind of ['monster','item','spell','craft']){
   const groups=kind==='item'?await Promise.all(categories.item.map(c=>search(kind,{category1:c.id}))):[await search(kind)];
   const rows=[...new Map(groups.flat().map(r=>[r.id,r])).values()];
