@@ -1,10 +1,10 @@
 window.BEGINNER_GUIDES = {
   updatedAt: '2026-12-02',
   sources: [
-    {name:'NCSOFT 經典版防具指南',url:'https://lineageclassic.plaync.com/zh-tw/guidebook/view?title=防具'},
-    {name:'NCSOFT 經典版地監指南',url:'https://lineageclassic.plaync.com/zh-tw/guidebook/view?title=地監'},
-    {name:'NCSOFT 經典版魔法百科',url:'https://lineageclassic.plaync.com/zh-tw/info/spell'},
-    {name:'NCSOFT 特里亞・盜賊介紹',url:'https://lineageclassic.plaync.com/zh-tw/conts/261111_update#section-8'},
+    {name:'公開防具指南',url:'https://lineageclassic.plaync.com/zh-tw/guidebook/view?title=防具'},
+    {name:'公開地監指南',url:'https://lineageclassic.plaync.com/zh-tw/guidebook/view?title=地監'},
+    {name:'公開魔法百科',url:'https://lineageclassic.plaync.com/zh-tw/info/spell'},
+    {name:'盜賊介紹資料',url:'https://lineageclassic.plaync.com/zh-tw/conts/261111_update#section-8'},
     {name:'155 天堂經典誌・職業起步參考',url:'https://wiki.game155.com/lineageclassic/guides/class-starter-routes/'},
     {name:'155 天堂經典誌・能力值參考',url:'https://wiki.game155.com/lineageclassic/guides/character-attributes/'}
   ],

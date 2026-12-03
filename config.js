@@ -18,7 +18,7 @@ window.SITE_CONFIG = {
     { question: '有哪些職業可以選擇？', answer: '官網目前提供王族、騎士、妖精、法師與盜賊的介紹。封測及正式開服實際開放的職業與技能內容，以本服公告和遊戲內說明為準。' },
     { question: '經驗、金幣與掉落倍率是多少？', answer: '經驗 3 倍；金幣 2 倍；掉落 2 倍。' },
     { question: '官網百科的資料就是本服設定嗎？', answer: '是。官網百科已收錄的資料作為真天堂本服設定。百科尚未提供的欄位，例如部分道具詳情與掉落機率，不會自行補造；實際開放時程及後續調整以本服公告為準。' },
-    { question: '電腦需要什麼規格？', answer: '本服比照 NCSOFT 公布的電腦規格。\n最低：Windows 10 64 位元；Intel Pentium Gold 或 AMD Athlon 以上；記憶體 8 GB；NVIDIA GeForce GTX 1050 Ti 或 AMD Radeon RX 580 以上；SSD 可用空間 40 GB；OpenGL 4.3 以上。\n建議：Windows 11 64 位元；Intel 第 11 代或 AMD Ryzen 5000 系列以上；記憶體 16 GB；顯示卡、SSD 與 OpenGL 要求同最低規格。ARM 裝置未支援。' },
+    { question: '電腦需要什麼規格？', answer: '最低：Windows 10 64 位元；Intel Pentium Gold 或 AMD Athlon 以上；記憶體 8 GB；NVIDIA GeForce GTX 1050 Ti 或 AMD Radeon RX 580 以上；SSD 可用空間 40 GB；OpenGL 4.3 以上。\n建議：Windows 11 64 位元；Intel 第 11 代或 AMD Ryzen 5000 系列以上；記憶體 16 GB；顯示卡、SSD 與 OpenGL 要求同最低規格。ARM 裝置未支援。' },
     { question: '遇到下載、登入或遊戲問題怎麼辦？', answer: '請透過官方 LINE @066aoygd 留言，提供發生時間、畫面截圖及操作情況，方便客服協助確認。請勿傳送帳號密碼或驗證碼。' }
   ],
   announcements: [
